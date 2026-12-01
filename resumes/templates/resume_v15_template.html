@@ -1,0 +1,380 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Alex Rivera — Resume</title>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap');
+        
+        @page {
+            size: A4;
+            margin: 9mm 11mm 9mm 11mm;
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+            font-size: 8.5pt;
+            line-height: 1.28;
+            color: #1e293b;
+            background-color: #ffffff;
+            -webkit-print-color-adjust: exact;
+        }
+
+        .header {
+            text-align: center;
+            border-bottom: 1.5pt solid #0f172a;
+            padding-bottom: 3.5px;
+            margin-bottom: 6px;
+        }
+
+        .candidate-name {
+            font-size: 17.5pt;
+            font-weight: 700;
+            letter-spacing: -0.3px;
+            color: #0f172a;
+            text-transform: uppercase;
+            margin-bottom: 1.5px;
+        }
+
+        .candidate-title {
+            font-size: 9.3pt;
+            font-weight: 600;
+            color: #1e40af;
+            margin-bottom: 2.5px;
+            letter-spacing: -0.1px;
+        }
+
+        .contact-info {
+            font-size: 8.0pt;
+            color: #475569;
+            font-weight: 400;
+        }
+
+        .contact-info a {
+            color: #1e40af;
+            text-decoration: none;
+        }
+
+        .contact-sep {
+            margin: 0 4px;
+            color: #cbd5e1;
+        }
+
+        .section {
+            margin-bottom: 5.5px;
+        }
+
+        .section-title {
+            font-size: 8.8pt;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 0.8px;
+            color: #0f172a;
+            border-bottom: 1pt solid #cbd5e1;
+            padding-bottom: 1.5px;
+            margin-bottom: 3.5px;
+        }
+
+        .summary-text {
+            font-size: 8.3pt;
+            color: #334155;
+            text-align: justify;
+            line-height: 1.28;
+        }
+
+        .expertise-table {
+            display: table;
+            width: 100%;
+            margin-bottom: 2px;
+        }
+
+        .expertise-row {
+            display: table-row;
+        }
+
+        .expertise-cat {
+            display: table-cell;
+            font-weight: 700;
+            color: #0f172a;
+            width: 26%;
+            padding-bottom: 2px;
+            font-size: 8.1pt;
+            vertical-align: top;
+        }
+
+        .expertise-val {
+            display: table-cell;
+            color: #334155;
+            width: 74%;
+            padding-bottom: 2px;
+            font-size: 8.1pt;
+            vertical-align: top;
+            line-height: 1.25;
+        }
+
+        .role-block {
+            margin-bottom: 5.5px;
+            page-break-inside: avoid;
+        }
+
+        .role-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: baseline;
+            margin-bottom: 1px;
+        }
+
+        .company-name {
+            font-size: 8.9pt;
+            font-weight: 700;
+            color: #0f172a;
+        }
+
+        .location-dates {
+            font-size: 8.0pt;
+            font-weight: 500;
+            color: #64748b;
+        }
+
+        .role-title {
+            font-size: 8.5pt;
+            font-weight: 600;
+            color: #1e40af;
+            margin-bottom: 1.5px;
+        }
+
+        .sub-track {
+            font-size: 8.0pt;
+            font-weight: 600;
+            color: #0f172a;
+            margin-top: 2px;
+            margin-bottom: 1px;
+        }
+
+        .bullet-list {
+            list-style-type: disc;
+            padding-left: 13px;
+        }
+
+        .bullet-list li {
+            margin-bottom: 1.5px;
+            font-size: 8.1pt;
+            color: #334155;
+            text-align: justify;
+            line-height: 1.25;
+        }
+
+        .bullet-list strong {
+            color: #0f172a;
+            font-weight: 600;
+        }
+
+        .env-line {
+            font-size: 7.7pt;
+            color: #475569;
+            margin-top: 1.5px;
+            font-style: italic;
+        }
+
+        .cert-list {
+            font-size: 8.0pt;
+            color: #334155;
+            line-height: 1.30;
+        }
+
+        .edu-item {
+            font-size: 8.0pt;
+            color: #334155;
+            margin-bottom: 2px;
+            line-height: 1.28;
+        }
+
+        .lang-interests {
+            font-size: 8.0pt;
+            color: #334155;
+            line-height: 1.28;
+        }
+        
+        /* Page break control */
+        .page-break-before {
+            page-break-before: always;
+        }
+    </style>
+</head>
+<body>
+
+<!-- ==================== PAGE 1 ==================== -->
+<div class="header">
+    <div class="candidate-name">Alex Rivera</div>
+    <div class="candidate-title">Lead Cloud Architect &amp; AI Systems Engineer | Enterprise Delivery Lead</div>
+    <div class="contact-info">
+        Paris, France (100% Remote / Hybrid across Europe &amp; EMEA)
+        <span class="contact-sep">•</span> +33 1 00 00 00 00
+        <span class="contact-sep">•</span> <a href="mailto:alex.rivera@example.com">alex.rivera@example.com</a>
+        <span class="contact-sep">•</span> <a href="https://www.linkedin.com/in/alexrivera-sample/">linkedin.com/in/alexrivera-sample</a>
+    </div>
+</div>
+
+<div class="section">
+    <div class="section-title">Professional Summary</div>
+    <div class="summary-text">
+        Senior Agile Coach, Product Coach, and Technical Delivery Lead with a software engineering foundation (INSA Toulouse) and 10+ years of experience scaling delivery, modern engineering craftsmanship, and digital platforms across tier-1 banking, media, and cloud platforms. Bridges the gap between product strategy (partnering with Product Managers, Product Owners, and UX Designers), agile delivery at scale (SAFe, LeSS, Spotify Model), modern software engineering (Clean Architecture, REST APIs, CI/CD, TDD), and practical AI integration. Actively pioneering the AI-Augmented Software Development Lifecycle (SDLC): embedded with AI Center squads to coach product teams, architected specialized AI agents in Atlassian Rovo to automate discovery-to-backlog synthesis and BDD test suites (cutting cycle time by 35%), and deployed Model Context Protocol (MCP) bridges connecting enterprise Jira Cloud specifications directly to developer coding environments. Creator of "Alignify", a custom Jira Forge portfolio solution for cross-tribe dependency mapping and flow telemetry.
+    </div>
+</div>
+
+<div class="section">
+    <div class="section-title">Areas of Expertise</div>
+    <div class="expertise-table">
+        <div class="expertise-row">
+            <div class="expertise-cat">Agile Delivery &amp; Scaling</div>
+            <div class="expertise-val">Scaled Agile Framework (SAFe), Large-Scale Scrum (LeSS), Spotify Model, PI Planning, Scrum of Scrums, Lean Flow, OKRs, Value Stream Mapping</div>
+        </div>
+        <div class="expertise-row">
+            <div class="expertise-cat">Product Coaching &amp; Discovery</div>
+            <div class="expertise-val">Product Vision Definition, Story Mapping, Example Mapping, Design Thinking, Backlog Prioritization, User Story Slicing, UX/Design Alignment</div>
+        </div>
+        <div class="expertise-row">
+            <div class="expertise-cat">AI-Augmented Engineering</div>
+            <div class="expertise-val">Atlassian Rovo (AI Agents), Model Context Protocol (MCP), Prompt-to-Spec Workflows, Automated BDD Test Generation, Developer Tooling Integration</div>
+        </div>
+        <div class="expertise-row">
+            <div class="expertise-cat">Software &amp; Cloud Platforms</div>
+            <div class="expertise-val">Fullstack (.NET, Python, Vue.js), Clean &amp; Hexagonal Architecture, BDD/TDD, REST APIs, Microservices, CI/CD, Jira Cloud &amp; Jira Forge App Dev</div>
+        </div>
+    </div>
+</div>
+
+<div class="section">
+    <div class="section-title">Professional Experience</div>
+
+    <!-- Wemanity AI SDLC Track -->
+    <div class="role-block">
+        <div class="role-header">
+            <span class="company-name">Wemanity (Enterprise Banking Mandate)</span>
+            <span class="location-dates">Remote | Dec 2021 – Present</span>
+        </div>
+        <div class="role-title">Senior Agile Coach &amp; Product Delivery Lead (AI-Augmented SDLC)</div>
+        
+        <div class="sub-track">AI Center Coaching, Agentic SDLC &amp; Governed Delivery (2024 – Present):</div>
+        <ul class="bullet-list">
+            <li><strong>Embedded with the bank's AI Center of Excellence squads and business product teams</strong>, coaching Product Owners, PMs, and engineers on backlog refinement, Definition of Ready/Done for AI capabilities, and sustained delivery flow alongside business-as-usual (BAU) features.</li>
+            <li><strong>Created multiple specialized AI agents in Atlassian Rovo</strong> for product delivery workflows: automated the ingestion of UX/PM discovery workshop deliverables into structured roadmaps, Epics, Features, User Stories, acceptance criteria, and BDD test suites, <strong>cutting backlog refinement cycle time by 35%</strong>.</li>
+            <li><strong>Connected Jira Cloud context directly to developer coding environments</strong> (Cursor, AI coding assistants) via Model Context Protocol (MCP), <strong>accelerating initial feature scaffolding by 30%</strong> under governed delivery standards.</li>
+            <li><strong>Spearheaded AI enablement and prompt engineering workshops for 6 product squads (40+ engineers and Product Owners)</strong>, achieving <strong>85% sustained active adoption</strong> of AI-assisted delivery workflows.</li>
+        </ul>
+
+        <div class="sub-track" style="margin-top: 2px;">Product &amp; Scaled Agile Coaching — Data &amp; Supply Chain Tribes (2021 – 2024):</div>
+        <ul class="bullet-list">
+            <li><strong>Coached Product Owners, PMs, UX designers, and engineering leads across key banking tribes</strong>—including the <strong>Data &amp; Digital Enablers Tribe</strong> and <strong>Supply Chain Finance Tribe</strong> (50+ engineers)—facilitating Product Vision, Story Mapping, Design Thinking, and Value Stream Mapping workshops to translate strategic roadmaps into prioritized feature backlogs.</li>
+            <li><strong>Orchestrated scaled enterprise delivery</strong> through joint Program Increment (PI) Planning, Increment Reviews, Inspect &amp; Adapt cycles, and systemic cross-tribe dependency governance.</li>
+            <li><strong>Engineered and deployed "Alignify"</strong>, a custom Jira Forge application providing real-time dependency mapping, predictive alerts, and epic progression tracking for business and engineering leadership.</li>
+            <li><strong>Administered Jira Cloud instances and supported data engineering squads on enterprise data platform initiatives</strong>, ensuring clear backlog definition, dependency visibility, and cross-squad delivery predictability.</li>
+        </ul>
+        <div class="env-line"><strong>Environment:</strong> Atlassian Rovo (AI Agents), Jira Cloud, Jira Forge, Confluence, Model Context Protocol (MCP), SAFe, Spotify Model, OKRs, Value Stream Mapping, CI/CD.</div>
+    </div>
+
+    <!-- Axel Springer -->
+    <div class="role-block">
+        <div class="role-header">
+            <span class="company-name">Axel Springer</span>
+            <span class="location-dates">Paris, France | Sep 2019 – Dec 2021</span>
+        </div>
+        <div class="role-title">Agile Delivery Lead &amp; Senior Scrum Master</div>
+        <ul class="bullet-list">
+            <li><strong>Steered end-to-end product delivery for 2 cross-functional feature teams</strong> developing a high-traffic B2B web and digital media platform.</li>
+            <li><strong>Piloted the architectural transition from monolith to microservices and on-prem to AWS</strong>, coordinating with technical stakeholders to ensure zero critical business downtime.</li>
+            <li><strong>Instituted the "3 Amigos" specification practice</strong> (Product, Dev, QA) and championed Test-Driven Development (TDD) / BDD and Clean Architecture, <strong>reducing production defect leakage by 35%</strong>.</li>
+            <li><strong>Implemented the Spotify Squads Health Check framework and flow metrics</strong> (cycle time, predictability), <strong>stabilizing sprint commitment accuracy from 60% to over 80%</strong>.</li>
+        </ul>
+        <div class="env-line"><strong>Environment:</strong> AWS (Microservices, Docker, IaC), Scrum@Scale, .NET Core, Web API, GitHub, TeamCity, Octopus, TDD, BDD, Spotify Health Check.</div>
+    </div>
+
+</div>
+
+<!-- ==================== PAGE 2 ==================== -->
+<div class="page-break-before"></div>
+
+<div class="section" style="margin-top: 2px;">
+    <!-- SwissCaution -->
+    <div class="role-block">
+        <div class="role-header">
+            <span class="company-name">SwissCaution</span>
+            <span class="location-dates">Nyon, Switzerland | Jun 2018 – Sep 2019</span>
+        </div>
+        <div class="role-title">Scrum Master &amp; Technical Coach (LeSS)</div>
+        <ul class="bullet-list">
+            <li><strong>Served as Scrum Master for a cross-functional feature team</strong> developing a mission-critical digital rent guarantee platform.</li>
+            <li><strong>Facilitated Large-Scale Scrum (LeSS) ceremonies</strong> across teams (Multi-Team Backlog Refinements, Overall Retrospectives), driving cross-team alignment in a high-trust, no-blame environment.</li>
+            <li><strong>Delivered hands-on technical coaching</strong> on TDD, Hexagonal Architecture, and Mob Programming, partnering closely with the DevOps Tech Lead to elevate code craftsmanship.</li>
+            <li><strong>Fostered a continuous improvement culture, achieving an 85% sprint goal achievement rate across 30+ consecutive 2-week sprints</strong>.</li>
+        </ul>
+        <div class="env-line"><strong>Environment:</strong> Large-Scale Scrum (LeSS), Hexagonal Architecture, TDD, XP (Pair/Mob programming, CI/CD), .NET Core, Web API, OpenAPI, Vue.js, Jenkins, Docker Swarm.</div>
+    </div>
+
+    <!-- Amadeus -->
+    <div class="role-block">
+        <div class="role-header">
+            <span class="company-name">Amadeus</span>
+            <span class="location-dates">Sophia Antipolis, France | Jan 2016 – Jun 2018</span>
+        </div>
+        <div class="role-title">Scrum Master &amp; Development Leader</div>
+        <ul class="bullet-list">
+            <li><strong>Led a squad of 7 developers and 2 QA specialists</strong> delivering core modules for an enterprise Property Management System (PMS) and CRS integration.</li>
+            <li><strong>Facilitated cross-team coordination at Scrum of Scrums level across 4 squads</strong> to resolve blockers and synchronize multi-team release roadmaps.</li>
+            <li><strong>Contributed hands-on fullstack development and technical architecture guidance</strong> (.NET Core, C++, Python, Vue.js) alongside the Product Owner on backlog prioritization.</li>
+        </ul>
+        <div class="env-line"><strong>Environment:</strong> Scrum of Scrums, TDD, XP, .NET Core, C++, Python, Vue.js, Web API, Jira, Jenkins.</div>
+    </div>
+
+    <!-- Capgemini -->
+    <div class="role-block">
+        <div class="role-header">
+            <span class="company-name">Capgemini</span>
+            <span class="location-dates">Sophia Antipolis, France | Oct 2013 – Dec 2015</span>
+        </div>
+        <div class="role-title">Technical Lead &amp; Fullstack Software Engineer</div>
+        <div class="env-line" style="margin-bottom: 2px; font-style: normal; color: #64748b;">Technical Leader (2015) | Full Stack Development Engineer (2013–2014)</div>
+        <ul class="bullet-list">
+            <li><strong>Led a development team of 4 engineers</strong> building enterprise web applications (SPA) and REST APIs for facility management operations.</li>
+            <li><strong>Designed and administered Continuous Integration &amp; Continuous Deployment (CI/CD) pipelines</strong>, establishing automated testing standards that halved release build failures.</li>
+            <li><strong>Delivered hands-on TDD and CI/CD training sessions</strong> for engineering team members, promoting software craftsmanship and code quality standards.</li>
+        </ul>
+        <div class="env-line"><strong>Environment:</strong> Fullstack .NET, SPA, MVC, REST Web API, HTML5/CSS3, Xamarin, TDD, GitLab, Jenkins.</div>
+    </div>
+</div>
+
+<div class="section">
+    <div class="section-title">Certifications</div>
+    <div class="cert-list">
+        • <strong>Generative AI for Business with Microsoft Azure OpenAI</strong> — Microsoft Azure<br>
+        • <strong>AI for Product Management</strong> — Mind The Product<br>
+        • <strong>Certified OKR Foundation</strong> — OKR Institute<br>
+        • <strong>Certified Professional in Agile Coaching (ICP-ACC) &amp; Team Facilitation (ICP-ATF)</strong> — ICAgile<br>
+        • <strong>Facilitating Growth in Agile Teams</strong> — The Agile Company
+    </div>
+</div>
+
+<div class="section">
+    <div class="section-title">Education</div>
+    <div class="edu-item">
+        • <strong>Master 2 Degree in IT Management</strong> (2012–2013) — IAE Lyon, France<br>
+        • <strong>Engineering Degree in Software Engineering</strong> (2007–2012) — INSA Toulouse / ENSA Marrakech
+    </div>
+</div>
+
+<div class="section">
+    <div class="section-title">Languages &amp; Community</div>
+    <div class="lang-interests">
+        • <strong>Languages:</strong> English (Fluent / Full professional, TOEIC &amp; Edinburgh Certified), French (Native / Bilingual), Arabic (Native / Bilingual)<br>
+        • <strong>Community:</strong> Agile Meetups &amp; Communities of Practice, Coding Dojo Organizer
+    </div>
+</div>
+
+</body>
+</html>

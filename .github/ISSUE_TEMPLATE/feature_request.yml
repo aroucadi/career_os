@@ -1,0 +1,22 @@
+name: Feature Request
+description: Propose a new feature, ATS rule, or agent skill enhancement
+title: "[FEAT]: "
+labels: ["enhancement"]
+body:
+  - type: markdown
+    attributes:
+      value: We welcome concrete, evidence-backed capability proposals.
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem Statement
+      description: What specific developer or candidate bottleneck are you encountering?
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposed Solution
+      description: Describe the ideal workflow, CLI command, or skill phase.
+    validations:
+      required: true

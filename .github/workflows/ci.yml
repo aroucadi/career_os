@@ -1,0 +1,78 @@
+name: CI Pipeline
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+
+env:
+  PYTHONDONTWRITEBYTECODE: "1"
+  PYTHONUNBUFFERED: "1"
+  CI: "true"
+
+jobs:
+  backend-test:
+    name: Backend Tests & Standards Audit
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout Code
+        uses: actions/checkout@v4
+
+      - name: Set up Python 3.12
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: "pip"
+
+      - name: Install Python Dependencies
+        run: |
+          python -m pip install --upgrade pip
+          pip install -r requirements.txt
+
+      - name: Run Test Suite (pytest)
+        run: |
+          pytest tests/ -v
+
+      - name: Run Deterministic ATS Keyword Audit
+        run: |
+          python skills/ats-surgeon/scripts/audit_resume.py \
+            --resume resumes/sample_resume.md \
+            --jd 07_TARGET_JDS/JD_30_Transformation_Coach_AI_Agile.md \
+            --format table || [ $? -eq 1 ]
+
+  frontend-check:
+    name: Frontend TypeScript Check & Build
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout Code
+        uses: actions/checkout@v4
+
+      - name: Set up Node.js 22
+        uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+          cache: "npm"
+          cache-dependency-path: frontend/package-lock.json
+
+      - name: Install Frontend Dependencies
+        working-directory: frontend
+        run: npm ci
+
+      - name: Run TypeScript Type Check
+        working-directory: frontend
+        run: npx tsc --noEmit
+
+      - name: Run Next.js Production Build
+        working-directory: frontend
+        run: npm run build

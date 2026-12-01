@@ -1,0 +1,52 @@
+{
+  "id": "test_candidate",
+  "full_name": "Test Candidate",
+  "headline": "AI Engineer",
+  "resume_file": "resumes/test_candidate_cv.txt",
+  "contact_email": "candidate@careeros.ai",
+  "linkedin_url": null,
+  "mobility": {
+    "base_location": "Paris, Hybrid / Remote",
+    "remote_preference": "100% Remote or Flexible Hybrid",
+    "travel_tolerance": "Executive milestones, quarterly kickoffs",
+    "unacceptable_commutes": []
+  },
+  "languages": {
+    "fluent_languages": [
+      "English Professional",
+      "French Native / Bilingual"
+    ],
+    "blocker_languages": []
+  },
+  "commercials": {
+    "freelance_tjm_eur": "850 - 1,050 EUR / day",
+    "permanent_salary_eur": "115k - 135k EUR",
+    "currency": "EUR"
+  },
+  "scope": {
+    "primary_titles": [
+      "AI Engineer",
+      "AI Program Director & Operating Model Architect"
+    ],
+    "seniority": "Senior / Executive / Lead",
+    "anti_roles": [
+      "Junior IC",
+      "Unsupervised Maintenance"
+    ],
+    "core_domains": [
+      "Enterprise Technology",
+      "Banking & Finance",
+      "AI Systems"
+    ]
+  },
+  "proof_metrics": [
+    {
+      "category": "Scale",
+      "label": "Scale Metric",
+      "evidence": "AI Engineer",
+      "keywords": [
+        "Engineer"
+      ]
+    }
+  ]
+}

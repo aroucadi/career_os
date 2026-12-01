@@ -1,0 +1,31 @@
+name: Bug Report
+description: File a bug or unexpected behavior in CareerOS or ATS-Surgeon
+title: "[BUG]: "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: Thanks for reporting an issue! Please provide reproduction steps.
+  - type: input
+    id: environment
+    attributes:
+      label: Environment
+      description: OS, Python version, Node.js version, and execution mode (Local Studio, CLI, or Agent Skill).
+      placeholder: "Windows 11, Python 3.12, Node 20, Local Studio (run_local.bat)"
+    validations:
+      required: true
+  - type: textarea
+    id: description
+    attributes:
+      label: Problem Description
+      description: What happened and what did you expect to happen?
+    validations:
+      required: true
+  - type: textarea
+    id: reproduction
+    attributes:
+      label: Steps to Reproduce
+      description: Provide minimal steps or commands to reproduce the issue.
+      placeholder: "1. Run 'python run_local.py'\n2. Drop sample resume\n3. See error..."
+    validations:
+      required: true

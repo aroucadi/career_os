@@ -1,0 +1,63 @@
+# Environment & Secrets
+.env
+.env.*
+!.env.example
+!.env.cloud.example
+gcp_credentials.json
+*.pem
+*.key
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+.venv/
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Logs & Temporary
+logs/
+*.log
+full_prompt.md
+.cache/
+cache/
+*.tmp
+
+# SQLite WAL temporary files
+*.db-wal
+*.db-shm
+*.db
+storage/*.db
+storage/*.json
+storage/*.jsonl
+pipeline_state.json
+storage/backups/
+
+# Node & Next.js
+node_modules/
+.next/
+frontend/node_modules/
+frontend/.next/
+frontend/out/
+
+# Resumes / Uploads temporary files
+resumes/uploads/
+resumes/tailored/*.tmp
+resumes/tailored/ats_tailored_*
+brag-output/
+
+# Candidate Privacy & Personal PII Guardrails
+*Alaa*
+*alaa*
+*ROUCADI*
+*roucadi*
+resumes/private/
+storage/attachments/*
+reports/
+launch-kit/
+evals/reports/

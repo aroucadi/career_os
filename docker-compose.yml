@@ -1,0 +1,34 @@
+version: "3.8"
+
+services:
+  careeros:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: careeros-app
+    restart: unless-stopped
+    ports:
+      - "8080:8080"
+    environment:
+      - PORT=8080
+      - NODE_ENV=production
+      - DEFAULT_MODEL=gemini-3.8-flash
+      - GEMINI_API_KEY=${GEMINI_API_KEY:-}
+      - ANTHROPIC_API_KEY=${ANTHROPIC_API_KEY:-}
+      - OLLAMA_BASE_URL=${OLLAMA_BASE_URL:-http://host.docker.internal:11434/v1}
+      - CAREEROS_SECRET_KEY=${CAREEROS_SECRET_KEY:-local-development-secret-key-32chars}
+      - STRIPE_SECRET_KEY=${STRIPE_SECRET_KEY:-}
+    volumes:
+      # Persist SQLite WAL database, candidate profiles, and generated PDF resumes
+      - ./storage:/app/storage
+      - ./profiles:/app/profiles
+      - ./resumes:/app/resumes
+    extra_hosts:
+      # Enables container to connect to host's Ollama instance seamlessly
+      - "host.docker.internal:host-gateway"
+    healthcheck:
+      test: ["CMD", "curl", "-f", "http://127.0.0.1:8080/api/health"]
+      interval: 15s
+      timeout: 5s
+      retries: 3
+      start_period: 10s

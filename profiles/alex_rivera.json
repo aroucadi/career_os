@@ -1,0 +1,96 @@
+{
+  "id": "alex_rivera",
+  "full_name": "Alex Rivera",
+  "headline": "Lead Cloud Architect & AI Systems Engineer | Enterprise Delivery Lead",
+  "resume_file": "resumes/sample_resume.md",
+  "contact_email": "alex.rivera@example.com",
+  "linkedin_url": "https://www.linkedin.com/in/alexrivera-sample/",
+  "mobility": {
+    "base_location": "Paris, France (100% Remote / Hybrid across Europe & EMEA)",
+    "remote_preference": "100% Remote across Europe/EMEA",
+    "travel_tolerance": "Periodic travel for quarterly kickoffs, PI planning, and key client milestones",
+    "unacceptable_commutes": [
+      "Vienna",
+      "Munich",
+      "Frankfurt",
+      "Zurich",
+      "multi-day weekly on-site commutes"
+    ]
+  },
+  "languages": {
+    "fluent_languages": [
+      "English (Fluent / C1+ professional working proficiency)",
+      "French (Bilingual / Native)"
+    ],
+    "blocker_languages": [
+      "German",
+      "Dutch",
+      "Scandinavian languages",
+      "Italian"
+    ]
+  },
+  "commercials": {
+    "freelance_tjm_eur": "800 - 1,000 EUR / day",
+    "permanent_salary_eur": "110k - 130k EUR base + bonus",
+    "currency": "EUR"
+  },
+  "scope": {
+    "primary_titles": [
+      "AI Delivery Lead & Operating Model Architect",
+      "Lead Cloud Architect & AI Systems Engineer",
+      "AI Center of Excellence Lead",
+      "Head of AI Platform Delivery"
+    ],
+    "seniority": "Senior / Lead / Executive Director tier (10+ YOE)",
+    "anti_roles": [
+      "individual contributor (IC) junior or mid Python developer"
+    ],
+    "core_domains": [
+      "Tier-1 Banking",
+      "Corporate Finance / Factoring",
+      "Cloud Infrastructure",
+      "Enterprise AI Systems"
+    ]
+  },
+  "proof_metrics": [
+    {
+      "category": "Scale",
+      "label": "Banking CoE Scale",
+      "evidence": "Governed 3 banking tribes and 7 squads (~50 engineers/POs) across 3 AI product streams.",
+      "keywords": [
+        "7 squad",
+        "50 engineer",
+        "3 tribe"
+      ]
+    },
+    {
+      "category": "Innovation",
+      "label": "Agentic SDLC & Tooling",
+      "evidence": "Shipped enterprise AI agent workflows with Spec-Driven Development (SDD) guardrails.",
+      "keywords": [
+        "agent",
+        "claude code",
+        "spec-driven",
+        "sdd"
+      ]
+    },
+    {
+      "category": "Tooling IP",
+      "label": "Alignify Custom Jira App",
+      "evidence": "Created Alignify, a custom internal portfolio dependency application for cross-tribe delivery.",
+      "keywords": [
+        "alignify"
+      ]
+    },
+    {
+      "category": "Governance",
+      "label": "EU AI Act Risk Gates",
+      "evidence": "Enforced hands-on EU AI Act risk classification and Responsible AI production release gates.",
+      "keywords": [
+        "eu ai act",
+        "responsible ai",
+        "governance gate"
+      ]
+    }
+  ]
+}
