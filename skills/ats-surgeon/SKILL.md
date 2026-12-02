@@ -4,6 +4,10 @@ description: Use when evaluating a resume against a job description, calculating
 metadata:
   author: Alaa Eddine Roucadi <alaa.roucadi@gmail.com>
   version: "2.4.4"
+  allowed-tools:
+    - file_read
+    - run_script
+    - bash
   tags:
     - ats
     - resume
