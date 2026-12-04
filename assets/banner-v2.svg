@@ -101,13 +101,13 @@
       <text x="624" y="60" class="muted">Transforms accomplishments into high-impact metrics</text>
       <text x="1200" y="40" class="accent-hot" font-weight="800">&gt;</text>
       <text x="1224" y="40" class="white" font-weight="800" letter-spacing="1.5">AI INTERVIEW SIMULATOR</text>
-      <text x="1224" y="60" class="muted">Mock executive behavioral & technical grilling</text>
+      <text x="1224" y="60" class="muted">Mock executive behavioral &amp; technical grilling</text>
       <text x="0" y="96" class="accent-hot" font-weight="800">&gt;</text>
       <text x="24" y="96" class="white" font-weight="800" letter-spacing="1.5">LOCAL SQLITE LEDGER</text>
       <text x="24" y="116" class="muted">Zero resume data leaves your local machine</text>
       <text x="600" y="96" class="accent-hot" font-weight="800">&gt;</text>
       <text x="624" y="96" class="white" font-weight="800" letter-spacing="1.5">SALARY BENCHMARKING</text>
-      <text x="624" y="116" class="muted">Senior enterprise consulting & executive ranges</text>
+      <text x="624" y="116" class="muted">Senior enterprise consulting &amp; executive ranges</text>
       <text x="1200" y="96" class="accent-hot" font-weight="800">&gt;</text>
       <text x="1224" y="96" class="white" font-weight="800" letter-spacing="1.5">MULTI-PROFILE ARCHITECTURE</text>
       <text x="1224" y="116" class="muted">Manage bespoke resumes for distinct industry roles</text>
@@ -122,7 +122,7 @@
       <text x="147" y="66" font-size="52" fill="#06b6d4">100%</text>
       <text x="440" y="66" font-size="52" fill="#06b6d4">4</text>
       <text x="733" y="66" font-size="52" fill="#06b6d4">0</text>
-      <text x="1027" y="66" font-size="52" fill="#3b82f6"><1s</text>
+      <text x="1027" y="66" font-size="52" fill="#3b82f6">&lt;1s</text>
       <text x="1320" y="66" font-size="52" fill="#3b82f6">100/100</text>
       <text x="1613" y="66" font-size="52" fill="#f6b44b">MIT</text>
       
