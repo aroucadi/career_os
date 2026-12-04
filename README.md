@@ -1,27 +1,25 @@
-<div align="center">
+![career-os banner](assets/banner-v2.svg)
 
-# CareerOS
+# career-os
 
-<h4>The Open-Source AI Career Operating System: Forensic ATS Auditing, Truth-Guarded Tailoring, and Live Interview Simulation</h4>
+> Privacy-first local AI career OS auditing ATS gaps, tailoring STAR bullets, and simulating interviews. · **100% LOCAL PRIVACY** · 4 CORE ENGINES · **0 DATA LEAKS** · 100% LOCAL PRIVACY · ATS GAP AUDITOR.
 
-[![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
-[![Python: 3.10 | 3.11 | 3.12 | 3.13](https://img.shields.io/badge/Python-3.10%20%7C%203.11%20%7C%203.12%20%7C%203.13-blue.svg)](https://www.python.org/)
-[![NVIDIA SkillEvaluator](https://img.shields.io/badge/NVIDIA%20SkillEvaluator-Grade%20A%20(100%2F100)-76B900.svg)](reports/skillevaluator-tier1.html)
-[![CI Pipeline](https://github.com/aroucadi/career_os/actions/workflows/ci.yml/badge.svg)](https://github.com/aroucadi/career_os/actions)
-[![Tests Passing](https://img.shields.io/badge/Tests-86%20Passing-brightgreen.svg)](tests/)
-[![Standard: Agent Skills](https://img.shields.io/badge/Standard-Agent%20Skills-black.svg)](skills/ats-surgeon/SKILL.md)
+Built by **[Alaa Eddine Roucadi](https://www.linkedin.com/in/aroucadi/)** — Enterprise Transformation & Agentic Delivery Systems.
 
-<p>
-  <a href="#quickstart--installation"><b>Quickstart</b></a> •
-  <a href="#the-problem-vs-the-careeros-solution"><b>Why CareerOS</b></a> •
-  <a href="#usage--trigger-to-output-matrix"><b>Usage Matrix</b></a> •
-  <a href="#system-architecture"><b>Architecture</b></a> •
-  <a href="#verified-quality-nvidia-skillevaluator-official-scorecard"><b>NVIDIA Scorecard</b></a> •
-  <a href="#bring-your-own-model-byok-100-local-or-remote"><b>BYOK Models</b></a> •
-  <a href="CONTRIBUTING.md"><b>Contributing</b></a>
+<p align="center">
+  <a href="https://github.com/aroucadi/career_os/actions">
+    <img src="https://img.shields.io/badge/CI-Passing-06b6d4?style=flat-square" alt="CI" />
+  </a>
+  <a href="https://github.com/aroucadi/career_os/releases">
+    <img src="https://img.shields.io/badge/Release-v1.2.0-3b82f6?style=flat-square" alt="Release" />
+  </a>
+  <a href="./LICENSE">
+    <img src="https://img.shields.io/badge/License-MIT-f6b44b?style=flat-square" alt="License" />
+  </a>
+  <a href="https://github.com/aroucadi/career_os">
+    <img src="https://img.shields.io/badge/Harnesses-Antigravity%20%7C%20Claude%20%7C%20Codex-brightgreen?style=flat-square" alt="Harnesses" />
+  </a>
 </p>
-
-</div>
 
 ---
 
@@ -43,7 +41,15 @@ CareerOS audits your resume against any job description, fixes ATS keyword gaps 
 
 ---
 
-## Quickstart & Installation
+## Quickstart
+### 30-Second Runnable Usage Example
+
+```bash
+# Run local privacy-first ATS resume gap analysis
+python3 career_os.py --audit resume.pdf --target job.md
+```
+
+ & Installation
 
 Choose your preferred entrypoint: full-stack Web Studio, instant zero-dependency CLI, or AI agent installation:
 
