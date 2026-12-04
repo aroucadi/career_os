@@ -146,12 +146,29 @@ class DatabaseManager:
             );
             """)
 
+            # 9. Candidate Preference Memory (DeepLearning.AI Lesson 4)
+            cursor.execute("""
+            CREATE TABLE IF NOT EXISTS candidate_preferences (
+                candidate_id TEXT PRIMARY KEY,
+                career_mode TEXT NOT NULL DEFAULT 'freelance',
+                min_day_rate REAL DEFAULT NULL,
+                min_annual_salary REAL DEFAULT NULL,
+                remote_policy TEXT NOT NULL DEFAULT '100% Remote',
+                target_locations TEXT NOT NULL DEFAULT '["Europe", "Remote"]',
+                dealbreakers TEXT NOT NULL DEFAULT '[]',
+                preferred_tech TEXT NOT NULL DEFAULT '[]',
+                raw_preferences_json TEXT NOT NULL DEFAULT '{}',
+                updated_at TEXT NOT NULL
+            );
+            """)
+
             # Create Indexes for fast querying
             cursor.execute("CREATE INDEX IF NOT EXISTS idx_talent_status ON talent_profiles(readiness_status);")
             cursor.execute("CREATE INDEX IF NOT EXISTS idx_matches_cand ON recruiter_matches(candidate_id);")
             cursor.execute("CREATE INDEX IF NOT EXISTS idx_matches_status ON recruiter_matches(opt_in_status);")
             cursor.execute("CREATE INDEX IF NOT EXISTS idx_tokens_match ON consent_tokens(match_id);")
             cursor.execute("CREATE INDEX IF NOT EXISTS idx_recruiter_key ON recruiter_orgs(api_key);")
+            cursor.execute("CREATE INDEX IF NOT EXISTS idx_pref_mode ON candidate_preferences(career_mode);")
 
             # Seed default development recruiter org if not present
             cursor.execute("SELECT org_id FROM recruiter_orgs WHERE api_key = 'cr_live_test123'")
